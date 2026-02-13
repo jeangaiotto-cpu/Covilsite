@@ -1,0 +1,122 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>COVIL — Call & Valorant BR</title>
+  <style>
+    :root {
+      --bg: #0b0b0b;
+      --card: #121212;
+      --neon: #7c5cff; /* roxo neon */
+      --text: #eaeaea;
+      --muted: #9aa0a6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(124,92,255,.15), transparent),
+                  radial-gradient(800px 400px at 90% 10%, rgba(0,255,170,.08), transparent),
+                  var(--bg);
+      color: var(--text);
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 24px; }
+    .hero {
+      min-height: 60vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      gap: 16px;
+    }
+    .badge {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      padding: 8px 14px;
+      border: 1px solid #2a2a2a;
+      border-radius: 999px;
+      background: rgba(255,255,255,.03);
+    }
+    h1 {
+      font-size: clamp(28px, 6vw, 56px);
+      margin: 0;
+      letter-spacing: 0.5px;
+    }
+    .subtitle { color: var(--muted); max-width: 640px; }
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 14px 22px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--neon), #00ffb2);
+      color: #060606;
+      text-decoration: none;
+      font-weight: 800;
+      box-shadow: 0 10px 30px rgba(124,92,255,.35);
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .cta:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(124,92,255,.45); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01));
+      border: 1px solid #1f1f1f;
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .card h3 { margin-top: 0; }
+    .footer {
+      margin-top: 40px;
+      padding: 24px 0;
+      border-top: 1px solid #1f1f1f;
+      color: var(--muted);
+      text-align: center;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <span class="badge">🦈 COVIL • Call & Valorant BR</span>
+      <h1>Entre no Covil</h1>
+      <p class="subtitle">
+        O covil de quem joga sério, fecha duo/trio e cola em call todo dia. 
+        Sem toxidade, com gameplay.
+      </p>
+      <a class="cta" href="https://discord.gg/qTjs2paMf" target="_blank" rel="noopener">
+        ENTRAR NO COVIL (DISCORD)
+      </a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>🔊 Calls todo dia</h3>
+        <p>Salas ativas pra jogar, trocar ideia e fechar time.</p>
+      </div>
+      <div class="card">
+        <h3>🎯 Valorant</h3>
+        <p>Duo, trio e squad pra ranked e treino de mira.</p>
+      </div>
+      <div class="card">
+        <h3>🎁 Eventos</h3>
+        <p>Sorteios, desafios e cargos especiais.</p>
+      </div>
+      <div class="card">
+        <h3>👑 Staff ativa</h3>
+        <p>Organização e moderação pra manter o clima daora.</p>
+      </div>
+    </section>
+
+    <div class="footer">
+      © 2026 Covil • 🦈 Entre e domina o lobby
+    </div>
+  </main>
+</body>
+</html>
